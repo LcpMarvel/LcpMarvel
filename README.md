@@ -7,7 +7,7 @@
 # 你好，我是 LcpMarvel 👋
 
 <!-- INTRO:START -->
-最近主要在两条线上折腾：一是中文 TTS，给 MiniMax、豆包、Gemini 写了几个语音合成的 agent skill，比较在意多音字、语气和停顿这些朗读细节；二是用 Rust 做本地自动化工具，比如视频号发布 CLI、Steam 配置管理库，顺手都包装成 skill，让 Claude Code 这类 AI 工具能直接调用。
+最近主要在做两件事：一是中文 TTS 的 agent skill，围绕多音字纠音、停顿和语气反复打磨，让 MiniMax、豆包、Gemini 这些引擎读稿更像人；二是用 Rust 写本地工具，从视频号自动化到 Steam 配置管理，顺手都打包成 Claude Code 等 AI 工具能直接调用的 skill。
 <!-- INTRO:END -->
 
 ## 🛠 最近在折腾
