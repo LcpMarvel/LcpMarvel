@@ -7,13 +7,13 @@
 # 你好，我是 LcpMarvel 👋
 
 <!-- INTRO:START -->
-平时主要用 Rust 写贴着中文场景的本地工具：文档解析结果的后处理、中文 TTS 的发音细节、微信视频号自动化，偶尔也管管 Steam 本地配置。最近在把这些工具封装成 skill，让 Claude Code、Codex 这类 AI 工具能直接调用。写东西习惯把边界做保守——解析后处理绝不新增一字、fail-open 不拖垮上游，配置能读能写也能恢复。
+大部分时间在写 Rust 本地工具：处理 MinerU 解析结果里的跨页断句和伪标题，也把微信视频号、Steam 这类桌面软件封装成 CLI 和库。中文 TTS 也做得比较多，主要折腾多音字、语气词、停顿这些发音细节。最近把这些工具陆续封装成 skill，方便 Claude Code 等 AI 工具直接调用。
 <!-- INTRO:END -->
 
 ## 🛠 最近在折腾
 
 <!-- RECENT:START -->
-- **[mineru-refine](https://github.com/LcpMarvel/mineru-refine)** — MinerU 解析结果后处理器：修复伪标题、跨页断句/拆表、页面家具，绝不新增一字、fail-open 不搞崩上游。Rust 核心，Python/JS  绑定。 <sub>(Rust · ★14 · 2026-12-02)</sub>
+- **[mineru-refine](https://github.com/LcpMarvel/mineru-refine)** — MinerU 解析结果后处理器：修复伪标题、跨页断句/拆表、页面家具，绝不新增一字、fail-open 不搞崩上游。Rust 核心，Python/JS  绑定。 <sub>(Rust · ★14 · 2026-12-03)</sub>
 - **[volce-tts-director](https://github.com/LcpMarvel/volce-tts-director)** — 火山引擎豆包中文 TTS skill：多音字校对、语音指令、引用上文与音频生成，可通过 npx skills 安装。 <sub>(Python · 2026-12-02)</sub>
 - **[trojan-installer](https://github.com/LcpMarvel/trojan-installer)** — — <sub>(Shell · 2026-11-20)</sub>
 - **[minimax-tts-director](https://github.com/LcpMarvel/minimax-tts-director)** — MiniMax 中文 TTS skill：多音字行内纠音、IPA 发音字典、语气词与停顿、网页声音复刻与音频生成，可通过 npx skills 安装。 <sub>(Python · 2026-11-10)</sub>
