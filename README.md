@@ -7,13 +7,13 @@
 # 你好，我是 LcpMarvel 👋
 
 <!-- INTRO:START -->
-平时做的事大致两条线：一是给 Claude Code 这类工具写 Agent Skill，覆盖中文 TTS 纠音、动效设计、视频号自动化这些具体场景；二是用 Rust 做配套的本地工具，比如单二进制 CLI，或者给文档解析结果做善后——修伪标题、跨页断句，原则是不添一字、不搞崩上游。会比较在意中文语境里的细节，多音字、语气词停顿、断句这些琐碎问题，往往决定 AI 的产出能不能直接拿来用。
+手头的项目大多围绕一件事：让 AI Agent 在中文内容场景里真正能干活——TTS 的多音字纠音、文档解析结果的修复、视频号的本地发布自动化，都封装成一两条命令就能装的 skill。另一个方向是 motion design，想让 Agent 生成的动效摆脱一点 PPT 味。工程实现上偏爱 Rust，图的是单二进制、跨语言绑定，以及 fail-open、不把上游搞崩的克制。
 <!-- INTRO:END -->
 
 ## 🛠 最近在折腾
 
 <!-- RECENT:START -->
-- **[motion-director](https://github.com/LcpMarvel/motion-director)** — Framework-agnostic motion design director & anti-PPT / anti-AI-slop agent skill for Remotion, HTML/GSAP, and HyperFrames <sub>(Python · 2026-12-04)</sub>
+- **[motion-director](https://github.com/LcpMarvel/motion-director)** — Framework-agnostic motion design director & anti-PPT / anti-AI-slop agent skill for Remotion, HTML/GSAP, and HyperFrames <sub>(Python · 2026-12-06)</sub>
 - **[mineru-refine](https://github.com/LcpMarvel/mineru-refine)** — MinerU 解析结果后处理器：修复伪标题、跨页断句/拆表、页面家具，绝不新增一字、fail-open 不搞崩上游。Rust 核心，Python/JS  绑定。 <sub>(Rust · ★14 · 2026-12-03)</sub>
 - **[volce-tts-director](https://github.com/LcpMarvel/volce-tts-director)** — 火山引擎豆包中文 TTS skill：多音字校对、语音指令、引用上文与音频生成，可通过 npx skills 安装。 <sub>(Python · 2026-12-02)</sub>
 - **[trojan-installer](https://github.com/LcpMarvel/trojan-installer)** — — <sub>(Shell · 2026-11-20)</sub>
