@@ -7,7 +7,7 @@
 # 你好，我是 LcpMarvel 👋
 
 <!-- INTRO:START -->
-最近主要在写内容生产方向的 agent skill：从解说视频的音频混音、动态设计到封面和中文 TTS，各环节做成有专业判断的「导演」，目标是让产出别那么 AI 味。另一条线是文档解析后处理，用 Rust 给 MinerU 写了个修伪标题、跨页断表的后处理器，原则是不增一字、fail-open 不搞崩上游。
+最近主要在写一系列 director skill，让 agent 在解说视频的混音、动效、封面和中文 TTS 这些环节里当导演，顺带治治 PPT 感和 AI 味儿。另一条线是文档解析的后处理，mineru-refine 用 Rust 修 MinerU 输出里的伪标题、跨页断句这类问题，原则是不增一字、不搞崩上游。
 <!-- INTRO:END -->
 
 ## 🛠 最近在折腾
