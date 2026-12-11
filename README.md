@@ -7,7 +7,7 @@
 # 你好，我是 LcpMarvel 👋
 
 <!-- INTRO:START -->
-最近主要在写一系列 director skill，让 agent 在解说视频的混音、动效、封面和中文 TTS 这些环节里当导演，顺带治治 PPT 感和 AI 味儿。另一条线是文档解析的后处理，mineru-refine 用 Rust 修 MinerU 输出里的伪标题、跨页断句这类问题，原则是不增一字、不搞崩上游。
+最近做的事大致两条线：一条是把视频制作的各个环节做成可安装的 agent skill，覆盖音频与 BGM 混排、动效设计、封面、中文 TTS，核心思路是把导演的专业判断写成模型能执行的规则，压住 AI 生成常见的套路感。另一条线偏工程，用 Rust 写了 mineru-refine，修 MinerU 解析结果里的伪标题、跨页断句和拆表，原则是绝不新增一字、fail-open，不拖垮上游。
 <!-- INTRO:END -->
 
 ## 🛠 最近在折腾
