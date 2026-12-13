@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" width="840" height="232" role="img" aria-label="Michael Lyu (@LcpMarvel) — Solo Founder &amp; Indie Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="840" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E407C"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="88%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="96%" cy="86%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card">
+      <rect x="1" y="1" width="838" height="230" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect x="1" y="1" width="838" height="230" fill="url(#bg)"/>
+    <rect x="1" y="1" width="838" height="230" fill="url(#glow1)"/>
+    <rect x="1" y="1" width="838" height="230" fill="url(#glow2)"/>
+
+    <!-- Subtle right-hand architectural grid -->
+    <g stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1">
+      <line x1="620" y1="0" x2="620" y2="232"/>
+      <line x1="680" y1="0" x2="680" y2="232"/>
+      <line x1="740" y1="0" x2="740" y2="232"/>
+      <line x1="800" y1="0" x2="800" y2="232"/>
+      <line x1="590" y1="48" x2="840" y2="48"/>
+      <line x1="590" y1="96" x2="840" y2="96"/>
+    </g>
+
+    <!-- Top brand-spectrum hairline -->
+    <rect x="1" y="1" width="838" height="3.5" fill="url(#accent)"/>
+
+    <!-- Top-right minimal node-routing emblem (Signal -> Gate -> Shipped) -->
+    <g transform="translate(656, 26)">
+      <path d="M16 36 H58 L74 20 H116 M58 36 L74 52 H116" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="16" cy="36" r="7" fill="#1E407C"/>
+      <circle cx="16" cy="36" r="3" fill="#FCFBF7"/>
+      <rect x="51" y="29" width="14" height="14" rx="3" transform="rotate(45 58 36)" fill="#6366F1"/>
+      <rect x="112" y="13" width="28" height="14" rx="7" fill="#10B981"/>
+      <rect x="112" y="45" width="20" height="14" rx="7" fill="#0F172A"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="838" height="230" rx="16" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+    <!-- Founder status badge -->
+    <rect x="36" y="26" width="336" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="51" cy="39" r="6.5" fill="#10B981" fill-opacity="0.20"/>
+    <circle cx="51" cy="39" r="3.5" fill="#059669"/>
+    <text x="64" y="43.2" font-size="11.5" font-weight="600" fill="#065F46" letter-spacing="0.3">INDIE DEVELOPER · SOLO FOUNDER · 独立创业中</text>
+
+    <!-- Name & Handle -->
+    <text x="36" y="92" font-size="30" font-weight="800" fill="#0F172A" letter-spacing="-0.5">Michael Lyu <tspan font-size="17" font-weight="500" fill="#64748B" dx="6">@LcpMarvel</tspan></text>
+
+    <!-- Core Positioning -->
+    <text x="36" y="126" font-size="15" font-weight="600" fill="#1E293B">用 AI 与确定性系统工程构建「一人产品工作室」——独立打磨真实可用的商业产品与开源工具。</text>
+    <text x="36" y="151" font-size="13" font-weight="400" fill="#475569">Shipping web products, browser extensions, compilers &amp; AI agent skills from zero to production.</text>
+
+    <!-- Bottom 3 Domain Chips -->
+    <g transform="translate(36, 174)">
+      <rect x="0" y="0" width="248" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="16" cy="17" r="4" fill="#1E407C"/>
+      <text x="28" y="21.5" font-size="12.5" font-weight="600" fill="#0F172A">独立产品 <tspan font-weight="400" fill="#64748B">· 万卷听 / Tramito / Inlay</tspan></text>
+
+      <rect x="260" y="0" width="248" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="276" cy="17" r="4" fill="#6366F1"/>
+      <text x="288" y="21.5" font-size="12.5" font-weight="600" fill="#0F172A">开源基建 <tspan font-weight="400" fill="#64748B">· Rust / TypeScript / 编译器</tspan></text>
+
+      <rect x="520" y="0" width="248" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="536" cy="17" r="4" fill="#10B981"/>
+      <text x="548" y="21.5" font-size="12.5" font-weight="600" fill="#0F172A">Agent 生态 <tspan font-weight="400" fill="#64748B">· 设计 / 音视频 / 编码</tspan></text>
+    </g>
+  </g>
+</svg>
