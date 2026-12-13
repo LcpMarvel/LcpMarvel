@@ -15,39 +15,39 @@
 <table>
   <tr>
     <td width="72" align="center" valign="middle">
-      <a href="https://wanjuanting.com/">
+      <a href="https://wanjuanting.com/" target="_blank" rel="noopener noreferrer">
         <img src="./assets/icon-wanjuanting.svg" width="48" height="48" alt="万卷听" />
       </a>
     </td>
     <td valign="middle">
-      <b><a href="https://wanjuanting.com/">万卷听</a></b> · 英语与日语（JLPT）在线听力练习与模拟考场
-      &nbsp;·&nbsp; <a href="https://wanjuanting.com/"><sub>🌐 访问官网 ↗</sub></a><br/>
+      <b><a href="https://wanjuanting.com/" target="_blank" rel="noopener noreferrer">万卷听</a></b> · 英语与日语（JLPT）在线听力练习与模拟考场
+      &nbsp;·&nbsp; <a href="https://wanjuanting.com/" target="_blank" rel="noopener noreferrer"><sub>🌐 访问官网 ↗</sub></a><br/>
       <sub>覆盖中高考、四六级、新托福、雅思机考与 JLPT N1–N3。支持免费水平诊断、分题型专项训练与整卷全真模考，交卷后可逐句重听、对照原文与查看错题解析。</sub>
     </td>
   </tr>
   <tr>
     <td width="72" align="center" valign="middle">
-      <a href="https://tramito.ai/">
+      <a href="https://tramito.ai/" target="_blank" rel="noopener noreferrer">
         <img src="./assets/icon-tramito.svg" width="48" height="48" alt="Tramito" />
       </a>
     </td>
     <td valign="middle">
-      <b><a href="https://tramito.ai/">Tramito</a></b> · 对话式 AI 流程图生成器（标准 BPMN 2.0）
-      &nbsp;·&nbsp; <a href="https://tramito.ai/"><sub>🌐 访问官网 ↗</sub></a>
-      &nbsp;·&nbsp; <a href="https://github.com/LcpMarvel/tramito-skill"><sub>🤖 公开 Skill ↗</sub></a><br/>
+      <b><a href="https://tramito.ai/" target="_blank" rel="noopener noreferrer">Tramito</a></b> · 对话式 AI 流程图生成器（标准 BPMN 2.0）
+      &nbsp;·&nbsp; <a href="https://tramito.ai/" target="_blank" rel="noopener noreferrer"><sub>🌐 访问官网 ↗</sub></a>
+      &nbsp;·&nbsp; <a href="https://github.com/LcpMarvel/tramito-skill" target="_blank" rel="noopener noreferrer"><sub>🤖 公开 Skill ↗</sub></a><br/>
       <sub>用自然语言对话梳理复杂业务流程，直接生成符合 BPMN 2.0 标准的流程图而非静态死图——支持在线预览、导出无水印 PNG / SVG / PDF 与标准 <code>.bpmn</code> 文件，可无缝导入主流建模器继续编辑。</sub>
     </td>
   </tr>
   <tr>
     <td width="72" align="center" valign="middle">
-      <a href="https://inlay.egoaide.com/">
+      <a href="https://inlay.egoaide.com/" target="_blank" rel="noopener noreferrer">
         <img src="./assets/icon-inlay.svg" width="48" height="48" alt="Inlay" />
       </a>
     </td>
     <td valign="middle">
-      <b><a href="https://inlay.egoaide.com/">Inlay</a></b> · 网页音视频双语字幕工作台（Chrome / Edge）
-      &nbsp;·&nbsp; <a href="https://inlay.egoaide.com/"><sub>🌐 产品主页 ↗</sub></a>
-      &nbsp;·&nbsp; <a href="https://chromewebstore.google.com/detail/inlay-%E2%80%94-incremental-bilin/mfnaobdpoeaajmpfkkmcbbfhaghikdoj"><sub>🧩 Chrome 商店 ↗</sub></a><br/>
+      <b><a href="https://inlay.egoaide.com/" target="_blank" rel="noopener noreferrer">Inlay</a></b> · 网页音视频双语字幕工作台（Chrome / Edge）
+      &nbsp;·&nbsp; <a href="https://inlay.egoaide.com/" target="_blank" rel="noopener noreferrer"><sub>🌐 产品主页 ↗</sub></a>
+      &nbsp;·&nbsp; <a href="https://chromewebstore.google.com/detail/inlay-%E2%80%94-incremental-bilin/mfnaobdpoeaajmpfkkmcbbfhaghikdoj" target="_blank" rel="noopener noreferrer"><sub>🧩 Chrome 商店 ↗</sub></a><br/>
       <sub>为网页视频与播客打造的双语字幕工作台。免配置即可上手（支持本机内置 AI，也可随时连接自有云端或本地模型），只按需听译正在观看的片段，暂停提前备好、看过的字幕 0 延迟回放；数据仅留在本机，支持导出 <code>.srt</code>。</sub>
     </td>
   </tr>
@@ -65,9 +65,9 @@
       <sub><b>MinerU PDF 解析结果后处理器</b> — 修复伪标题、漏标标题、跨页断句/拆表、表格残影与页眉页脚噪音，输出同构数据透明嵌入现有流水线。机械清洗与模型判定结合，由确定性门禁死守<b>「绝不新增一字」</b>与<b>「fail-open 绝不搞崩上游」</b>两条铁律。</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/LcpMarvel/tramito-layout">tramito-layout</a></b>
+      <b><a href="https://github.com/LcpMarvel/tramito-layout" target="_blank" rel="noopener noreferrer">tramito-layout</a></b>
       &nbsp;<code>TypeScript</code> <code>BPMN 2.0</code>
-      &nbsp;<a href="https://lcpmarvel.github.io/tramito-layout/"><sub>在线演示 ↗</sub></a><br/>
+      &nbsp;<a href="https://lcpmarvel.github.io/tramito-layout/" target="_blank" rel="noopener noreferrer"><sub>在线演示 ↗</sub></a><br/>
       <sub><b>面向大模型的 BPMN 2.0 布局编译器</b> — 输入无坐标的纯流程结构 JSON，编译输出带完整连线路由的 BPMN 2.0 XML；前端 <code>validateGraph</code> 输出结构化诊断供模型闭环自纠错，后端承诺「凡通过校验必可编译」。</sub>
     </td>
   </tr>
@@ -86,5 +86,5 @@
 ---
 
 <p align="center">
-  <sub>Solo Founder &amp; Indie Developer · <a href="https://wanjuanting.com/">万卷听</a> · <a href="https://tramito.ai/">Tramito</a> · <a href="https://inlay.egoaide.com/">Inlay</a></sub>
+  <sub>Solo Founder &amp; Indie Developer · <a href="https://wanjuanting.com/" target="_blank" rel="noopener noreferrer">万卷听</a> · <a href="https://tramito.ai/" target="_blank" rel="noopener noreferrer">Tramito</a> · <a href="https://inlay.egoaide.com/" target="_blank" rel="noopener noreferrer">Inlay</a></sub>
 </p>
